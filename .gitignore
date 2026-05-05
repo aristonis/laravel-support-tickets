@@ -1,0 +1,14 @@
+/vendor/
+/composer.lock
+/.phpunit.result.cache
+/.idea/
+/.vscode/
+/node_modules/
+npm-debug.log
+yarn-error.log
+.DS_Store
+*.swp
+*.swo
+*~
+.php_cs.cache
+.php-cs-fixer.cache
